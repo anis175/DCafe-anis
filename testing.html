@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⋆DCafe⋆</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightblue;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: #d55d5d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+nav {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 10px;
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+section {
+  padding: 20px;
+  text-align: center;
+}
+.menu-item {
+  display: inline-block;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 200px;
+  margin: 10px;
+  padding: 10px;
+}
+.menu-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: #218838;
+}
+#checkout-box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  margin: 30px auto;
+  border: 2px solid #000;
+}
+#checkout-box ul {
+  list-style: none;
+  padding: 0;
+}
+#checkout-box li {
+  margin: 5px 0;
+}
+footer {
+  background-color: #ffffff;
+  color: black;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⋆DCafe⋆</h1>
+<p>sekali cuba pasti ketagih</p>
+<nav>
+  <a href="#Menu">Menu</a>
+  <a href="#About">About us</a>
+  <a href="#Contact">Contact</a>
+  <a href="#checkout">Checkout</a>
+</nav>
+</header>
+
+<section id="Menu">
+<h2>Menu</h2>
+
+<!-- Drinks -->
+<div class="menu-item">
+<img src="https://www.nikonekomatcha.com/wp-content/uploads/2021/07/Matcha-cream-cheese-latte-2-683x1024.jpg">
+<h3>Matcha</h3>
+<p>RM6.00</p>
+<button onclick="addToCart('Matcha',6)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://gatherforbread.com/wp-content/uploads/2014/10/Dark-Chocolate-Mocha-1-683x1024.jpg">
+<h3>Mocha Coffee</h3>
+<p>RM5.00</p>
+<button onclick="addToCart('Mocha Coffee',5)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://www.brighteyedbaker.com/wp-content/uploads/2024/07/Dulce-de-Leche-Latte-Recipe.jpg">
+<h3>Hot Latte</h3>
+<p>RM5.00</p>
+<button onclick="addToCart('Hot Latte',5)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://mymorningmocha.com/wp-content/uploads/2023/09/biscoff-latte-recipe.jpg">
+<h3>Biscoff Latte</h3>
+<p>RM8.00</p>
+<button onclick="addToCart('Biscoff Latte',8)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://images.immediate.co.uk/production/volatile/sites/2/2023/03/Peach-iced-tea-197aa60.jpg?quality=90&resize=708,643">
+<h3>Peach Iced Tea</h3>
+<p>RM4.00</p>
+<button onclick="addToCart('Peach Iced Tea',4)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://www.acouplecooks.com/wp-content/uploads/2020/10/how-to-make-cappuccino-005.jpg">
+<h3>Cappucino</h3>
+<p>RM6.00</p>
+<button onclick="addToCart('Cappucino',6)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://loveincrediblerecipes.com/wp-content/uploads/2023/12/nespresso-americano-1200x1200-1.jpg">
+<h3>Hot Americano</h3>
+<p>RM5.00</p>
+<button onclick="addToCart('Hot Americano',5)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://coffeeclub.com.au/cdn/shop/files/Beverages_Product_Images_1200x1200_IcedChoc_1024x1024.jpg?v=1716270110">
+<h3>Iced Chocolatte</h3>
+<p>RM6.00</p>
+<button onclick="addToCart('Iced Chocolatte',6)">Beli</button>
+</div>
+
+<!-- Foods -->
+<div class="menu-item">
+<img src="https://images.themodernproper.com/production/posts/2016/ClassicCheeseBurger_9.jpg?w=1200&h=1200&q=60&fm=jpg&fit=crop&dm=1749310239&s=463b18fc3bb51dc5d96e866c848527c4">
+<h3>Burger</h3>
+<p>RM6.00</p>
+<button onclick="addToCart('Burger',6)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg">
+<h3>Pizza</h3>
+<p>RM8.00</p>
+<button onclick="addToCart('Pizza',8)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://images.themodernproper.com/production/posts/2022/Homemade-French-Fries_8.jpg?w=1200&h=1200&q=60&fm=jpg&fit=crop&dm=1662474181&s=15046582e76b761a200998df2dcad0fd">
+<h3>French Fries</h3>
+<p>RM7.00</p>
+<button onclick="addToCart('French Fries',7)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://www.tastyrewards.com/sites/default/files/2024-01/Ultimate%20Four%20Cheese%20Nachos.jpg">
+<h3>Nachos</h3>
+<p>RM10.00</p>
+<button onclick="addToCart('Nachos',10)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://www.allrecipes.com/thmb/Vg2cRidr2zcYhWGvPD8M18xM_WY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/11973-spaghetti-carbonara-ii-DDMFS-4x3-6edea51e421e4457ac0c3269f3be5157.jpg">
+<h3>Spaghetti</h3>
+<p>RM9.00</p>
+<button onclick="addToCart('Spaghetti',9)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fstatic.onecms.io%2Fwp-content%2Fuploads%2Fsites%2F43%2F2022%2F03%2F19%2F238691-Simple-Macaroni-And-Cheese-mfs_006.jpg&w=160&q=60&c=sc&poi=auto&orient=true&h=90">
+<h3>Macaroni</h3>
+<p>RM9.00</p>
+<button onclick="addToCart('Macaroni',9)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://www.foodandwine.com/thmb/Lh45jEiwS9cHvwOHQFDJ6agqAFI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/201305-r-florentine-beefsteak_0-2000-eea190cb4f0e4d68b0595f9042c1f3b8.jpg">
+<h3>Beefsteak</h3>
+<p>RM10.00</p>
+<button onclick="addToCart('Beefsteak',10)">Beli</button>
+</div>
+
+<div class="menu-item">
+<img src="https://www.kitchensanctuary.com/wp-content/uploads/2019/08/Korean-Fried-Chicken-square-FS-New-7377.jpg">
+<h3>Korean Fried Chicken</h3>
+<p>RM10.00</p>
+<button onclick="addToCart('Korean Fried Chicken',10)">Beli</button>
+</div>
+
+</section>
+
+<section id="checkout">
+<div id="checkout-box">
+<h2>Checkout 🛒</h2>
+<ul id="cart-list"></ul>
+<p><strong>Total: RM<span id="total">0</span></strong></p>
+<button onclick="confirmOrder()">Confirm Order</button>
+</div>
+</section>
+
+<section id="About">
+<h2>About Us</h2>
+<p>We only deliver within Malacca.</p>
+</section>
+
+<section id="Contact">
+<h2>Contact Us</h2>
+<p>📍 Jalan Tengkera No.14, Melaka</p>
+<p>📞 011 211 111</p>
+<p>📧 DCafe@yahoo.com</p>
+</section>
+
+<footer>
+<p>&copy; 2025 DCafe Sdn Bhd</p>
+</footer>
+
+<script>
+let cart = [];
+let total = 0;
+
+function addToCart(name, price){
+  cart.push({name, price});
+  total += price;
+  updateCart();
+  location.href = "#checkout"; // scroll ke checkout
+}
+
+function updateCart(){
+  const list = document.getElementById("cart-list");
+  const totalEl = document.getElementById("total");
+  list.innerHTML = "";
+  cart.forEach(item=>{
+    const li = document.createElement("li");
+    li.textContent = item.name + " - RM" + item.price;
+    list.appendChild(li);
+  });
+  totalEl.textContent = total;
+}
+
+function confirmOrder(){
+  if(cart.length===0){
+    alert("Troli kosong!");
+    return;
+  }
+  alert("Order Berjaya!\nTotal: RM" + total);
+  cart = [];
+  total = 0;
+  updateCart();
+}
+</script>
+
+</body>
+</html>
